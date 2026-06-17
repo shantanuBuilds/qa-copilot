@@ -1,0 +1,6 @@
+TimeoutError:
+locator.click()
+
+waiting for element
+
+Timeout 30000ms exceeded
