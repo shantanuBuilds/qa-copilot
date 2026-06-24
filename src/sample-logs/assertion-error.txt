@@ -1,0 +1,7 @@
+Error: expect(locator).toHaveText()
+
+Expected: Welcome Shantanu
+Received: Welcome Guest
+
+Call log:
+waiting for locator('.welcome-message')

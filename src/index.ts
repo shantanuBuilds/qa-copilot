@@ -1,14 +1,10 @@
+import { readLogFile } from "./services/fileReader";
 import { detectErrorType } from "./parser/logParser";
 
-const sampleLog = `
-TimeoutError:
-locator.click()
+const logContent = readLogFile(
+    "src/sample-logs/locator-error.txt"
+);
 
-waiting for element
-
-Timeout 30000ms exceeded
-`;
-
-const errorType = detectErrorType(sampleLog);
+const errorType = detectErrorType(logContent);
 
 console.log("Detected Error Type:", errorType);

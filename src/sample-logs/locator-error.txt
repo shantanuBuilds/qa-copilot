@@ -1,0 +1,7 @@
+Error: strict mode violation
+
+locator('.submit-btn')
+resolved to 2 elements
+
+Call log:
+waiting for locator('.submit-btn')

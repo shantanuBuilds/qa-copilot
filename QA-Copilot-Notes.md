@@ -70,3 +70,100 @@ String matching must be exact when using includes().
 
 Debugging Rule:
 Verify the actual input before changing logic.
+
+------------------------
+
+# Day 2
+
+## Feature Added
+
+Read Log File from Disk
+
+Flow:
+
+timeout-error.txt
+        ↓
+readLogFile()
+        ↓
+detectErrorType()
+        ↓
+Output
+
+## New Concept
+
+Node.js File System (fs)
+
+Purpose:
+Read and write files from disk.
+
+Example:
+
+import fs from "fs";
+
+## New Function
+
+readFileSync()
+
+Definition:
+Reads file contents synchronously and returns data immediately.
+
+Example:
+
+fs.readFileSync(path, "utf-8");
+
+## New Architecture Concept
+
+Separation of Concerns (SOC)
+
+Definition:
+Each file should have one responsibility.
+
+Examples:
+
+fileReader.ts
+→ Read Files
+
+logParser.ts
+→ Analyze Logs
+
+index.ts
+→ Coordinate Application Flow
+
+------------------------
+
+# QA Copilot v0.3
+
+## Failure Classification Engine
+
+Supported Categories:
+
+1. Timeout Error
+2. Locator Error
+3. Assertion Error
+
+Purpose:
+
+Convert raw Playwright failures into meaningful categories.
+
+Flow:
+
+Log File
+    ↓
+Classification Engine
+    ↓
+Error Category
+
+Learning:
+
+Classification is the process of assigning an input to a predefined category.
+
+Examples:
+
+TimeoutError
+→ Timeout Error
+
+strict mode violation
+→ Locator Error
+
+Expected:
+→ Assertion Error
